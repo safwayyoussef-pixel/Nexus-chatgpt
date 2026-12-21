@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Nexus">
+  <rect width="128" height="128" rx="28" fill="#0F172A"/>
+  <g stroke="#38BDF8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M36 92V36l56 56V36"/>
+  </g>
+  <g fill="#F8FAFC">
+    <circle cx="36" cy="36" r="9"/><circle cx="36" cy="92" r="9"/><circle cx="92" cy="36" r="9"/><circle cx="92" cy="92" r="9"/>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+node_modules/
+dist/
+dist-packages/
+.env
+*.sqlite
+test-results.json
