@@ -54,3 +54,4 @@ Vitest run at packaging time: **187 passed, 0 failed, 0 skipped** (187 tests in 
 - Live Firecrawl search/scrape (no API key in the build environment). Run `doctor --live`; then `node dist/nexus-server.mjs research "your topic" --depth quick`.
 - Installation and use inside real Codex, the ChatGPT desktop app, and ChatGPT web (no accounts/clients available). The manifests follow OpenAI's published Agent Plugins format and pass the validator, which is not an OpenAI-run check.
 - Docker image build/run, TLS/reverse-proxy setups, Windows paths, very long jobs (hours), and real rate-limit behavior under load.
+**Status:** Tested and verified working on `main` (December 22, 2026).
